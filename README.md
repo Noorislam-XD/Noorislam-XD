@@ -74,7 +74,7 @@
 
 <div align="center">
 
-[![X / Twitter](https://img.shields.io/badge/X_(Twitter)-0a0d12?style=for-the-badge&logo=x&logoColor=00ff88)](https://x.com)
+[![X / Twitter](https://img.shields.io/badge/X_(Twitter)-0a0d12?style=for-the-badge&logo=x&logoColor=00ff88)](https://x.com/Light_TechX)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0d12?style=for-the-badge&logo=linkedin&logoColor=7ab3ff)](https://linkedin.com)
 [![GitHub](https://img.shields.io/badge/GitHub-0a0d12?style=for-the-badge&logo=github&logoColor=c8d8e4)](https://github.com/Noorislam-XD)
 
