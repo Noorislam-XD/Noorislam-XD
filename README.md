@@ -32,13 +32,39 @@
 
 ## 🛡️ About Me
 
-- 🔭 **Currently working on:** Bug hunting & vulnerability research
+- 🔭 **Currently working on:** Bug hunting & vulnerability research, Kizuna and MarketPluseAi
 - 🌱 **Currently learning:** IDOR (Insecure Direct Object Reference) & web security
 - 👯 **Looking to collaborate on:** Open-source projects & bug bounties
 - 💬 **Ask me about:** Bug hunting, pentesting, space technology
 - ⚡ **Fun fact:** I genuinely believe there's life somewhere out there in the cosmos
 - 🎨 **Side quest:** Digital art — creating visuals in my free time
 - 😄 **Pronouns:** Light
+
+---
+
+## 🚀 Project Log
+
+**[Kizuna](https://github.com/Noorislam-XD/kizuna-mobile)** · `Flutter` `Dart`  
+Pick up where you left off in an anime or manga, even offline. Find your next series or try the daily quiz. [Get the Android beta](https://github.com/Noorislam-XD/kizuna-mobile/releases)
+
+<details>
+<summary>🎴 Peek inside Kizuna · Home, daily quiz and profile styles</summary>
+
+<p align="center">
+  <img width="25%" src="https://github.com/Noorislam-XD/kizuna-mobile/raw/main/docs/screenshots/home.png" alt="Kizuna recommendations and library" />
+  <img width="25%" src="https://github.com/Noorislam-XD/kizuna-mobile/raw/main/docs/screenshots/quiz.png" alt="Daily anime quiz" />
+  <img width="25%" src="https://github.com/Noorislam-XD/kizuna-mobile/raw/main/docs/screenshots/style.png" alt="Profile style shop" />
+</p>
+</details>
+
+**[MarketPluseAi](https://github.com/Noorislam-XD/MarketPluseAi)** · `JavaScript`  
+A Telegram bot that turns market moves, crypto prices and news into a single briefing with an AI summary.
+
+**[Adaptive Contextual PageRank](https://github.com/Noorislam-XD/acpr-research)** · `Python`  
+How should a search engine weigh fresh results against trusted sources? I’m testing that question with a ranking prototype and a working paper.
+
+**[ProblemAtlas](https://github.com/Noorislam-XD/ProblemAtlas-app)** · `TypeScript`  
+Find recurring problems in Reddit and Hacker News discussions and use Gemini to score potential startup ideas.
 
 ---
 
@@ -49,6 +75,7 @@
 | Category | Technologies |
 |----------|-------------|
 | **Languages** | ![Python](https://img.shields.io/badge/Python-0a0d12?style=flat-square&logo=python&logoColor=00ff88) ![C](https://img.shields.io/badge/C-0a0d12?style=flat-square&logo=c&logoColor=00ff88) ![C++](https://img.shields.io/badge/C++-0a0d12?style=flat-square&logo=cplusplus&logoColor=00ff88) |
+| **App & Web** | ![Flutter](https://img.shields.io/badge/Flutter-0a0d12?style=flat-square&logo=flutter&logoColor=7ab3ff) ![Dart](https://img.shields.io/badge/Dart-0a0d12?style=flat-square&logo=dart&logoColor=7ab3ff) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0d12?style=flat-square&logo=javascript&logoColor=f7df1e) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0d12?style=flat-square&logo=typescript&logoColor=7ab3ff) |
 | **Security** | ![BugBounty](https://img.shields.io/badge/Bug_Bounty-0a0d12?style=flat-square&logoColor=ff6b6b&color=ff6b6b) ![IDOR](https://img.shields.io/badge/IDOR-0a0d12?style=flat-square&color=ff6b6b) ![Pentesting](https://img.shields.io/badge/Pentesting-0a0d12?style=flat-square&color=ff6b6b) |
 | **OS & Tools** | ![Linux](https://img.shields.io/badge/Linux-0a0d12?style=flat-square&logo=linux&logoColor=00ff88) ![Git](https://img.shields.io/badge/Git-0a0d12?style=flat-square&logo=git&logoColor=00ff88) ![LLM](https://img.shields.io/badge/AI_/_LLM-0a0d12?style=flat-square&logo=openai&logoColor=7ab3ff) |
 
@@ -74,6 +101,7 @@
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/noorislam.in-0a0d12?style=for-the-badge&logo=firefoxbrowser&logoColor=00ff88)](https://noorislam.in/)
 [![X / Twitter](https://img.shields.io/badge/X_(Twitter)-0a0d12?style=for-the-badge&logo=x&logoColor=00ff88)](https://x.com/Light_TechX)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0d12?style=for-the-badge&logo=linkedin&logoColor=7ab3ff)](https://linkedin.com)
 [![GitHub](https://img.shields.io/badge/GitHub-0a0d12?style=for-the-badge&logo=github&logoColor=c8d8e4)](https://github.com/Noorislam-XD)
